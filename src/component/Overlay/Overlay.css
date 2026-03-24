@@ -1,0 +1,59 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100vh;
+
+  background: #00000080;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 1000;
+  .modal-box {
+    width: 677px;
+    height: 321px;
+    box-shadow: 2px 5px 10px 0px #0000001a;
+    background: #fff;
+    padding: 93px 80px 92px 80px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 53px;
+    h3 {
+      font-weight: 600;
+      font-size: 24px;
+      line-height: 100%;
+      letter-spacing: 0%;
+      text-transform: capitalize;
+    }
+    .modal-buttons {
+      display: flex;
+      justify-content: space-between;
+      width: 306px;
+      height: 50px;
+      button {
+        width: 140px;
+        height: 50px;
+        color: #fff;
+        border-radius: 4px;
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        border: none;
+        cursor: pointer;
+      }
+      .yesBtn {
+        background: #ef3826;
+      }
+      .noBtn {
+        background: #4880ff;
+      }
+    }
+  }
+}
